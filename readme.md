@@ -16,12 +16,27 @@ The docs are powered by [VitePress](https://vitepress.dev/). They are also viewa
 
 You can request changes by making a fork and opening a [pull request](https://github.com/qmk/qmk_firmware/pulls).
 
-## Supported Keyboards
+## Keyboards available on this fork:
+       
+* [8-bit retro keyboard](/keyboards/commodore/8bit) converting Commodore 8-bit keyboards to USB *and* *PS/2*
+    * Works with either the C64/V20 or the C16 matrix.
+    * See [this blog entry](https://wereallgeeks.wordpress.com/2026/10/21/8bitkeyboardcontroller/) on the matter.
 
 * [Model H](/keyboards/ibm/modelh/) and IBM Model M replacement controller
     * particularly [an added ISO variant](/keyboards/ibm/modelh/keymaps/iso_vial/)
+    * See [this blog entry](https://wereallgeeks.wordpress.com/2023/08/25/modelm/) where I explain the whole process.
+ 
+* [Model C16](/keyboards/modelc/) Using the Model H controller to interface Commodore 8-bit trough USB.
+     * Simple remapping for those with extra Model H controllers & old C16 keyboard matrix.
+     * see [this blog entry](https://wereallgeeks.wordpress.com/2026/09/30/modelc/) for the whole picture.
 
-The project also includes community support for [lots of other keyboards](/keyboards/).
+* [KeebForMom_Numpad](/keyboards/keebformom_numpad/) Driver to use same PCB as sandipratama's [KeebForMom](/keyboards/keebformom/) PCB as a numeric pad
+     * The initial 20 percent keyboard is correctly sized for a Tenky.
+     * See [this blog entry](https://wereallgeeks.wordpress.com/2026/11/20/byotenkey/) for more details.
+
+My keyboards are all compatible with [Vial](https://vial.rocks/)
+
+The main project also includes community support for [lots of other keyboards](/keyboards/).
 
 ## Maintainers
 
